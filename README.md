@@ -12,6 +12,8 @@
 
 </div>
 
+<img src="docs/screenshot.webp" alt="Screenshot of the EloTuri homepage" width="100%" />
+
 ---
 
 > This repository is the public showcase of EloTuri. The product code lives in a private repository; here you can see what the platform does, how it's structured and where it's going.
