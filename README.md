@@ -6,9 +6,9 @@
 
 **A platform connecting travel agencies and lodgings in the Lençóis Maranhenses, Brazil.**
 
-[![Live product](https://img.shields.io/badge/Live-eloturi.vercel.app-0A1F44?style=for-the-badge)](https://eloturi.vercel.app)
+[![Live product](https://img.shields.io/badge/Live-eloturi.com.br-0A1F44?style=for-the-badge)](https://eloturi.com.br)
 [![Instagram](https://img.shields.io/badge/Instagram-@eloturioficial-0A1F44?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/eloturioficial)
-[![Status](https://img.shields.io/badge/Status-Beta%20%2F%20testing-0A1F44?style=for-the-badge)](https://eloturi.vercel.app)
+[![Status](https://img.shields.io/badge/Status-Beta%20%2F%20testing-0A1F44?style=for-the-badge)](https://eloturi.com.br)
 
 </div>
 
@@ -71,4 +71,4 @@ EloTuri is in **beta/testing phase** with demo data. The lodging module is the f
 
 O **EloTuri** conecta agências de turismo e hospedagens dos Lençóis Maranhenses no mesmo painel: a pousada atualiza a disponibilidade, abre um quarto novo ou libera dias por cancelamento, e a agência sabe na hora — com busca por data, bairro, categoria e preço, calendário completo da hospedagem e contato direto pelo WhatsApp.
 
-Produto em fase de testes: [eloturi.vercel.app](https://eloturi.vercel.app) · [@eloturioficial](https://www.instagram.com/eloturioficial)
+Produto em fase de testes: [eloturi.com.br](https://eloturi.com.br) · [@eloturioficial](https://www.instagram.com/eloturioficial)
